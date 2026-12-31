@@ -1,16 +1,56 @@
-# Meet-landing-page-BR reponsive challange
-## Welcome! 👋
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues.🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![image](https://user-images.githubusercontent.com/94203956/192163856-57c2c41e-adf8-4ea5-91b9-3234047af573.png)
-![image](https://user-images.githubusercontent.com/94203956/192164359-13da28a5-d2a9-4ff3-b47a-b70205834e08.png)
-![image](https://user-images.githubusercontent.com/94203956/192164062-8409e604-0d57-407a-bea3-1edd7c33ceb0.png)
-![image](https://user-images.githubusercontent.com/94203956/192164223-dbd65b01-23bd-431e-b6d1-7e52fb37c1d4.png)📱
+<h1 align="center">Meet Landing Page — PT-BR</h1>
 
-![image](https://user-images.githubusercontent.com/94203956/192164395-c53a6169-2b85-4be8-8eec-d72f9f36c695.png)
-![image](https://user-images.githubusercontent.com/94203956/192164409-b32ec531-0746-4d3a-9eb2-049c8470c802.png)
-![image](https://user-images.githubusercontent.com/94203956/192164421-96563302-3054-405f-8346-1a8c9e10922c.png)🖥️
+<p align="center"><strong>A video meeting landing page built around portraits and numbered sections.</strong></p>
 
-## ⚠️ Note: The words "meet", "HD", were not translated because it would be strange.
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese.💪
+<p align="center">
+  <a href="https://gustavovitors.github.io/Meet-landing-page/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Meet-landing-page">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/meet-landing-page-rbTDS6OUR">Frontend Mentor Challenge</a>
+</p>
+
+[![Meet Landing Page in Brazilian Portuguese on desktop and mobile](docs/meet-landing-page-showcase.png)](https://gustavovitors.github.io/Meet-landing-page/)
+
+## Overview
+
+Meet frames its group-chat introduction with participant photos. A second photo grid leads into the collaboration features and download prompt.
+
+## Features
+
+- Compare the hero portraits on either side of the desktop headline with their mobile arrangement.
+- Follow the numbered dividers from the introduction to the photo-backed footer.
+
+## Built With
+
+**HTML** · **CSS** · **SCSS**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Meet-landing-page/) · [View the source on GitHub](https://github.com/GustavoVitorS/Meet-landing-page)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `styles/style.css` | Stylesheet loaded by the page |
+| `styles/style.scss` | Sass entry point |
+| `assets/` | Visual assets |
+| `docs/meet-landing-page-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Meet-landing-page.git
+cd Meet-landing-page
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled.
+
+To change the styling, edit `styles/style.scss` or its imports and compile the result to `styles/style.css` with Sass.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/meet-landing-page-rbTDS6OUR).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-22)
